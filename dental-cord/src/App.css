@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dental-blue: #124e87;
+  --color-dental-blue-dark: #0b355e;
+  --color-dental-green: #7ed957;
+  --color-dental-green-hover: #6bc445;
+  --color-dental-soft: #f4f9fd;
+}
+
+html {
+  scroll-behavior: smooth;
+}
